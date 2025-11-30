@@ -1,0 +1,15 @@
+{
+    "folders": [
+        {
+            "name": "Resoluciones Lógicas",
+            "path": "../../Resoluciones Lógicas"
+        },
+        {
+            "name": "Condicionales",
+            "path": "../../Resoluciones Lógicas/Condicionales"
+        },
+        {
+            "path": "../../Programación"
+        }
+    ]
+}
